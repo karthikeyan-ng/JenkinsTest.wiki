@@ -1,5 +1,3 @@
-https://www.youtube.com/watch?v=BvUkXrAAqjE
-
 General Tips
 ------------
 How to start jenkins manually in Windows or Mac?
